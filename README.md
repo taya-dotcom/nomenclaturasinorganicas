@@ -1,0 +1,2 @@
+# nomenclaturasinorganicas
+juego de quimica
